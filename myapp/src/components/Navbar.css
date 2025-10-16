@@ -1,0 +1,145 @@
+/* ======================================= */
+/* ✅ DESKTOP STYLES (769px and above) */
+/* ======================================= */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1rem 1.5rem;
+  background-color: white;
+  border-bottom: 0.05rem solid #e0e0e0;
+  font-family: 'Kumbh Sans', sans-serif;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+body {
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+}
+
+/* LOGO */
+.nav-left .logo {
+  height: 4rem;
+  width: auto;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+}
+
+.nav-left .logo:hover {
+  transform: scale(1.05);
+}
+
+/* Hides hamburger on desktop */
+.menu-toggle {
+  display: none;
+}
+
+.nav-content-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  margin: 0;
+  padding: 0;
+  margin-right: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-links a:hover {
+  color: #007bff;
+}
+
+.download-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 0.7rem 1.6rem;
+  border-radius: 10rem;
+  font-weight: 450;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 0.95rem;
+  margin-right: 1rem;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.download-btn:hover {
+  background-color: #0056b3;
+}
+
+/* ======================================= */
+/* 📱 MOBILE STYLES (768px and below) */
+/* ======================================= */
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    padding: 0.8rem 1rem;
+  }
+
+  /* Show hamburger button on mobile */
+  .menu-toggle {
+    display: block;
+    font-size: 2rem;
+    background: none;
+    border: none;
+    color: #007bff;
+    cursor: pointer;
+    z-index: 1001;
+  }
+
+  /* Hide the links initially */
+  .nav-content-wrapper {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: white;
+    border-top: 1px solid #e0e0e0;
+    text-align: center;
+    position: absolute;
+    top: 100%;
+    left: 0;
+  }
+
+  /* When menu is open */
+  .nav-content-wrapper.menu-open {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1rem 0;
+  }
+
+  .nav-links a {
+    font-size: 1rem;
+  }
+
+  .download-btn {
+    margin-bottom: 1rem;
+    padding: 0.7rem 1.4rem;
+    font-size: 0.9rem;
+  }
+
+  .nav-left .logo {
+    height: 2.5rem;
+  }
+}

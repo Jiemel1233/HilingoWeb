@@ -1,0 +1,2486 @@
+html, 
+body, 
+#root, 
+.app-container {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden; 
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Kumbh Sans', sans-serif;
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* ======================================= */
+/* INTRO SECTION LAYOUT (Base - Works for Both Mobile & PC) */
+/* ======================================= */
+.intro-section {
+    display: flex;
+    flex-direction: row; 
+    align-items: flex-start; 
+    justify-content: flex-start;
+    width: 100%;
+    padding: 2rem 1rem; 
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    min-height: 400px;
+}
+
+.text-content {
+    max-width: 400px; 
+    width: 60%; 
+    text-align: left; 
+    order: 1; 
+    position: relative;
+    padding-bottom: 2rem; 
+    margin-top: 2rem;
+}
+
+/* Heading Group */
+.heading-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* Left-aligned like desktop */
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.welcome-heading {
+    margin: 0; 
+    color: black;
+    font-weight: 700;
+    font-size: 8vw; 
+    line-height: 1;
+}
+
+/* Hilingoo Logo (img1) */
+.hilingo-logo img {
+    width: 55vw; 
+    max-width: 250px;
+    height: auto; 
+    margin: -1rem 0 0 0;
+}
+
+/* Learn Text */
+.learn {
+    color: black;
+    font-size: 1.3rem;
+    margin-top: 5rem; 
+    position: relative;
+    left: -2rem;
+}
+
+/* Every Text */
+.every {
+    margin: -1rem 0 2rem 0; 
+    color: #878282;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    position: relative; 
+    left: -2rem;
+    display: block; 
+    padding-bottom: 2.5rem; 
+}
+
+/* --- MOBILE BOXES (Using ::after on the text) --- */
+.highlight-phrase {
+    position: relative;
+    display: inline-block; 
+}
+
+/* Hide mobile boxes - use desktop boxes instead */
+.highlight-phrase::after {
+    content: none; /* Hide mobile boxes */
+}
+
+/* Individual editable boxes - each can be edited separately */
+.highlight-1::after {
+    content: none;
+}
+
+.highlight-2::after {
+    content: none;
+}
+
+
+
+.box {
+    margin: 0; 
+    border-style: solid;
+    border-color: #C6DAF4;
+    background-color: #C6DAF4;
+    height: 0.45rem;
+    pointer-events: auto;
+    user-select: auto;
+    -webkit-user-drag: element;
+    touch-action: manipulation;
+    cursor: pointer;
+}
+
+.box1 {
+    width: 8.5rem;
+    position: absolute;
+    top: -5rem;
+    left: 6rem;
+}
+
+.box2 {
+    width: 9.8rem;
+    position: absolute;
+    top: 18.6rem;
+    left: -0.20rem;
+}
+.border4{
+    width: 85rem;
+    border-style: solid;
+    border-color: #2a7ce6ce;
+    border-radius: 1rem;
+    height: 55rem;
+    position: relative;
+    top: -21.5rem;
+    left: -4rem;
+}
+
+.border5{
+    width: 22rem;
+    border-style: solid;
+    border-color: #2a7ce6ce;
+    border-radius: 1rem;
+    height: 25rem;
+    position: relative;
+    top: 3rem;
+    left: -4.3rem;
+}
+
+.border6{
+    width: 22rem;
+    border-style: solid;
+    border-color: #2a7ce6ce;
+    border-radius: 1rem;
+    height: 25rem;
+    position: relative;
+    top: -22rem;
+    left: 26rem;
+}
+
+.border7{
+    width: 22rem;
+    border-style: solid;
+    border-color: #2a7ce6ce;
+    border-radius: 1rem;
+    height: 25rem;
+    position: relative;
+    top: -47rem;
+    left: 56rem;
+}
+
+.picpic{
+    width: 60rem;
+    border-style: solid;
+    border-color: #2a7ce6ce;
+    border-radius: 1rem;
+    height: 25rem;
+    position: relative;
+    top:  10rem;
+    left: 9rem;
+}
+
+/* Text positioning inside border4 */
+.textt {
+    position: absolute;
+    top: 5.5rem; /* Upper position */
+    left: 8rem; /* Left position */
+    color: black !important;
+    font-size: 1.7rem !important;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+
+.textt2{
+    position: absolute;
+    top: 11rem; /* Upper position */
+    left: 3rem; /* Left position */
+    color: #878282 !important;
+    font-size: 1rem !important;
+    width: 22rem;
+    text-align: justify;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+
+.textt3 {
+    position: absolute;
+    top: 24rem; /* Upper position */
+    left: 4rem; /* Left position */
+    color: black !important;
+    font-size: 1.7rem !important;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+
+.textt4{
+    position: absolute;
+    top: 30rem; /* Upper position */
+    left: 2rem; /* Left position */
+    color: #878282 !important;
+    font-size: 1rem !important;
+    width: 23rem;
+    text-align:justify;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+.textt5 {
+    position: absolute;
+    top: 5.5rem; /* Upper position */
+    right: 5rem; /* Left position */
+    color: black !important;
+    font-size: 1.7rem !important;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+.textt6{
+    position: absolute;
+    top: 11rem; /* Upper position */
+    right: 3rem; /* Left position */
+    color: #878282 !important;
+    font-size: 1rem !important;
+    width: 20rem;
+    text-align: justify;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+.textt7 {
+    position: absolute;
+    top: 24rem; /* Upper position */
+    right: 6rem; /* Left position */
+    color: black !important;
+    font-size: 1.7rem !important;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+.textt8{
+    position: absolute;
+    top: 30rem; /* Upper position */
+    right: 1rem; /* Left position */
+    color: #878282 !important;
+    font-size: 1rem !important;
+    width: 22rem;
+    text-align:justify;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+.textt9 {
+    position: absolute;
+    top: 40rem; /* Upper position */
+    right: 34rem; /* Left position */
+    color: #2A7BE6 !important;
+    font-size: 1.7rem !important;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+.textt10{
+    position: absolute;
+    top: 44.5rem; /* Upper position */
+    right: 10.5rem; /* Left position */
+    color: #878282 !important;
+    font-size: 1rem !important;
+    width: 60rem;
+    text-align:justify;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+.textt11{
+    position: absolute;
+    top: 48rem; /* Upper position */
+    right: -1rem; /* Left position */
+    color: #878282 !important;
+    font-size: 1rem !important;
+    width: 60rem;
+    text-align:justify;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+.blue-circle {
+    position: absolute;
+    left: 26rem;
+    top: 12rem;
+    width: 60px;
+    height: 60px;
+    background-color: #007bff; /* blue */
+     border-radius: 50%; /* makes it a circle */ 
+}
+.blue-circle2 {
+    position: absolute;
+    left: 26rem;
+    top: 31.5rem;
+    width: 60px;
+    height: 60px;
+    background-color: #007bff; /* blue */
+     border-radius: 50%; /* makes it a circle */ 
+}
+.blue-circle3 {
+    position: absolute;
+    right: 25rem;
+    top: 12rem;
+    width: 60px;
+    height: 60px;
+    background-color: #007bff; /* blue */
+     border-radius: 50%; /* makes it a circle */ 
+}
+.blue-circle4 {
+    position: absolute;
+    right: 25rem;
+    top: 31.5rem;
+    width: 60px;
+    height: 60px;
+    background-color: #007bff; /* blue */
+     border-radius: 50%; /* makes it a circle */ 
+}
+  .about4 {
+    position: absolute;
+    top: 1rem; /* Inside border5 */
+    left: 5.4rem; /* Inside border5 */
+    color: black !important;
+    font-size: 1.3rem !important;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+
+.about5{
+    position: absolute;
+    top: 4rem; /* Below about4 */
+    left: .70rem; /* Inside border5 */
+    color: #878282 !important;
+    font-size: 0.85rem !important;
+    width: 21rem;
+    text-align: justify;
+    font-weight: 400;
+    margin: 0;
+    z-index: 10;
+    line-height: 1.4;
+}
+.about6{
+    position: absolute;
+    top: 1rem; /* Inside border6/border7 */
+    left: 5.5rem; /* Inside border6/border7 */
+    color: black !important;
+    font-size: 1.3rem !important;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+
+.about7{
+    position: absolute;
+    top: 4rem; /* Below about6 */
+    left: 2rem; /* Inside border6/border7 */
+    color: #878282 !important;
+    font-size: 0.9rem !important;
+    width: 18rem;
+    text-align: justify;
+    font-weight: 400;
+    margin: 0;
+    z-index: 10;
+    line-height: 1.4;
+}
+.about8{
+    position: absolute;
+    top: 1rem; /* Inside border6/border7 */
+    left: 2rem; /* Inside border6/border7 */
+    color: black !important;
+    font-size: 1.3rem !important;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+
+.about9{
+    position: absolute;
+    top: 4rem; /* Below about6 */
+    left: 1rem; /* Inside border6/border7 */
+    color: #878282 !important;
+    font-size: 0.85rem !important;
+    width: 20rem;
+    text-align: justify;
+    font-weight: 400;
+    margin: 0;
+    z-index: 10;
+    line-height: 1.4;
+}
+.about10{
+    color: #000 !important;
+    font-size: 1.7rem !important;
+    font-weight: 500 !important;
+    position: relative;
+    top: -40rem;
+    margin-top: -5rem;
+}
+.about-row {
+  display: flex;
+  justify-content: space-between; /* space between texts */
+  align-items: center;
+  gap: 3rem; /* spacing between items */
+}
+
+.about-row {
+  display: flex;
+  justify-content: space-between; /* space between icons/texts */
+  align-items: center;
+  gap: 2rem; /* spacing between columns */
+  flex-wrap: wrap; /* responsive */
+  margin-top: -38rem;
+  gap: 3rem;
+}
+
+.about-item {
+  display: flex;
+  flex-direction: column; /* icon above text */
+  align-items: center; /* center icon and text horizontally */
+  text-align: center;
+  flex: 1; /* evenly distribute width */
+  min-width: 150px; /* responsive */
+  position: relative;
+  top: 0rem; /* keep consistent with your previous position */
+}
+
+.about-icon {
+  width: 60px;  /* icon size */
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 1rem; /* space between icon and text */
+}
+
+.about-item p {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #878282;
+  line-height: 1.4;
+}
+.featuress1 {
+    color: #007bff !important;
+    font-size: 2.5rem !important;
+    font-weight: 700;
+    display: inline;
+    margin: 0.5rem;
+}
+
+.featuress2 {
+    color: #000 !important;
+    font-size: 2.5rem !important;
+    font-weight: 700;
+    display: inline;
+    margin: 0;
+}
+
+.aboutus1{
+  position: absolute;
+    top: 218rem; /* Below about6 */
+    left: 25rem; /* Inside border6/border7 */
+    color: #878282 !important;
+    font-size: 1.2rem !important;
+    width: 45rem;
+    font-weight: 400;
+    margin: 0;
+    z-index: 10;
+    line-height: 1.4;  
+}
+
+
+
+/* Download Button */
+.dlbut1 {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.8rem;
+    border-radius: 10rem; 
+    font-weight: 450;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-block;
+    position: static;
+    margin-top: 1rem;
+}
+
+.dlbut1:hover {
+    background-color: #0056b3;
+}
+
+/* --- IMAGE COLUMN (Base - Both Mobile & PC) --- */
+.img-column {
+    width: 50%; 
+    height: 25rem; 
+    order: 2;
+    margin: 0;
+    position: absolute; 
+    top: 5rem; 
+    right: 2rem; 
+    text-align: right;
+}
+
+.img-column img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: contain;
+}
+.team2 {
+  width: 35rem;
+  height: auto;
+  margin-top: -15.5rem;
+  margin-left: 21rem ;
+}
+
+
+.team2 img {
+  width: 100%;       /* fills container width */
+  height: auto;      /* keeps proper ratio */
+  object-fit: cover; /* crops if needed */
+}
+/* --- TEAM GRID LAYOUT --- */
+.team-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 3rem;
+  margin-top: 8rem;
+}
+
+/* --- TEAM MEMBER --- */
+.team-member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 187.52px;
+}
+
+/* --- TEAM BOX --- */
+.team-box {
+  width: 100%;
+  height: 183.51px;
+  border: 3px solid #2A7BE6;
+  border-radius: 1rem;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.team-box:hover {
+  transform: scale(1.05);
+}
+
+.team-box img {
+  width: 110%;
+  height: 105%;
+  object-fit: contain;
+}
+
+/* --- TEAM TEXT INFO --- */
+.team-name {
+  color: #2A7BE6 !important;
+  font-weight: 600;
+  font-size: 1.1rem !important;
+  width: 20rem;
+  margin-top: 0.6rem;
+  margin-bottom: 0.2rem;
+}
+
+.team-role {
+  font-size: 1.1rem !important;
+  color: black !important;
+  width: 20rem;
+  margin-top: -0.8rem;
+}
+
+/* --- TEAM DESCRIPTION --- */
+.team-desc {
+  font-size: 0.80rem !important;
+  color: #878282;
+  width: 13.5rem;
+  text-align: justify;
+  margin-top: 0.3rem;
+}
+
+
+
+
+
+
+/* ======================================= */
+/* DESKTOP VIEW */
+/* ======================================= */
+@media (min-width: 769px) {
+    .intro-section {
+        position: relative; 
+        flex-direction: row; 
+        justify-content: flex-start; 
+        align-items: flex-start;
+        gap: 0; 
+        padding: 4rem 2rem;
+        min-height: 500px; 
+    }
+    
+    .text-content {
+        max-width: 500px;
+        width: 40%;
+        text-align: left;
+        order: 1; 
+        margin-top: 5rem;
+        position: relative; 
+    }
+
+    .img-column {
+        width: 50rem; 
+        height: 30rem; 
+        order: 2;
+        margin: 0;
+        position: absolute; 
+        top: 16rem; 
+        right: -2rem; 
+        text-align: right;
+    }
+
+    .img-column img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    .heading-group {
+        align-items: flex-start;
+        margin-bottom: 0;
+    }
+
+    .welcome-heading {
+        font-size: 2rem; 
+        margin-top: 1rem;
+        margin-left: -3rem;
+    }
+
+    .hilingo-logo img {
+        width: 21.5rem;
+        margin-left: -3.7rem;
+    }
+
+    .learn, .every {
+        text-align: left;
+        margin-left: 0;
+    }
+
+
+    .dlbut1 {
+        margin-left: -2rem;
+        margin-top: 3rem;
+    }
+
+    .img-column2 {
+        position: absolute; 
+        top: -2rem; 
+        right: -29.8rem; 
+    }
+
+    .img-column2 img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        pointer-events: none;
+        user-select: none;
+        -webkit-user-drag: none;
+    }
+}
+    #feature{
+margin-top: 30rem;
+    }
+    #about-hilingo{
+margin-top: -30rem;
+    }
+     #about-us{
+margin-top: -5rem;
+    }
+     #contact{
+margin-top: 20rem;
+    }
+    #contact{
+        margin-top: -3rem;
+    }
+    #download{
+      margin-top: 8rem;
+    }
+
+
+/* ======================================= */
+/* FEATURES TEXT STYLES */
+/* ======================================= */
+.features1 {
+    color: #007bff !important;
+    font-size: 2.5rem !important;
+    font-weight: 700;
+    display: inline;
+    margin: 0.5rem;
+}
+
+.features2 {
+    color: #000 !important;
+    font-size: 2.5rem !important;
+    font-weight: 700;
+    display: inline;
+    margin: 0;
+}
+
+.about1{
+    color:  black !important;
+    font-size: 2.5rem !important;
+    font-weight: 700;
+    display: inline !important;
+    margin: 0.2rem;
+}
+
+.about2 {
+    color: #007bff !important;
+    font-size: 2.5rem !important;
+    font-weight: 700;
+    display: inline !important;
+    margin: 0.1rem;
+}
+
+.about3 {
+    color: #878282 !important;
+    font-size: 1rem !important;
+    font-weight: 1rem;
+    width: 40rem;
+    display: inline;
+    position: relative;
+    top: -1rem;
+}
+.con1 {
+    color: #000 !important;
+    font-size: 2.5rem !important;
+    font-weight: 500;
+    display: inline;
+    margin: 0;
+}
+.con2 {
+    color: #007bff !important;
+    font-size: 2.5rem !important;
+    font-weight: 500;
+    display: inline !important;
+    margin: 0.1rem;
+}
+.con3 {
+    color: #000 !important;
+    font-size: 2.5rem !important;
+    font-weight: 500;
+    display: inline;
+    margin: 0;
+}
+.con4 {
+    color: #007bff !important;
+    font-size: 2.5rem !important;
+    font-weight: 500;
+    display: inline !important;
+    margin: 0.1rem;
+}
+.con5 {
+    color: #000 !important;
+    font-size: 2.5rem !important;
+    font-weight: 500;
+    display: inline;
+    margin: 0;
+}
+
+.us1 {
+    color: #000 !important;
+    font-size: 2.5rem !important;
+    font-weight: 500;
+    display: inline;
+    margin: 0;
+}
+.us2 {
+    color: #007bff !important;
+    font-size: 2.5rem !important;
+    font-weight: 500;
+    display: inline !important;
+    margin: 0.1rem;
+}
+.us3{
+  color: #878282 !important;
+ margin-top: -1rem;
+ font-size: 1rem !important;
+}
+.us4{
+  color: #000000 !important;
+ margin-top: 5rem;
+ margin-left: -50rem;
+ font-size: 1.3rem !important;
+ font-weight: 300;
+}
+
+/* ======================================= */
+/* FEATURES IMAGE COLUMN (Applies to All Devices) */
+/* ======================================= */
+.img-column3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10rem; /* move up or down as needed */
+  z-index: 2;
+}
+
+.img-column3 img {
+  width: 55rem; /* make smaller (try 50%, 40%) */
+  max-width: 350px;
+  height: auto;
+  object-fit: contain;
+  z-index: 2;
+}
+
+/* ======================================= */
+/* IMG COLUMNS 4-7 FOR BLUE CIRCLES */
+/* ======================================= */
+.img-column4 {
+  position: absolute;
+  left: 26rem;
+  top: 12rem;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 15;
+}
+
+.img-column4 img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.img-column5 {
+  position: absolute;
+  left: 26rem;
+  top: 31.5rem;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 15;
+}
+
+.img-column5 img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.img-column6 {
+  position: absolute;
+  right: 25rem;
+  top: 12rem;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 15;
+}
+
+.img-column6 img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.img-column7 {
+  position: absolute;
+  right: 25rem;
+  top: 31.5rem;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 15;
+}
+
+.img-column7 img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+.circle-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  margin-left: 10rem;
+  margin-top: 4rem;
+}
+
+.circle-row {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  position: relative;
+}
+
+.ring {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  left: -10px;
+  top: -10px;
+  z-index: 0; /* behind the circle */
+}
+
+.number-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #1e73ea;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+  position: relative;
+  z-index: 1; /* keep number on top of the ring */
+}
+
+.step-text {
+  font-size: 1rem;
+  color: #000000;
+  font-weight: 200;
+  margin-left: 0.50rem;
+}
+
+.qr-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: -36rem;
+  margin-left: 30rem;
+}
+
+.qr-code {
+  width: 16rem;
+  height: 16.5rem;
+  border: 1px solid #2A7BE6;
+  border-radius: 1rem;
+  padding: 1rem;
+  transition: transform 0.2s ease;
+}
+
+.qr-code:hover {
+  transform: scale(1.05);
+}
+
+.qr-text {
+  margin-top: 0.5rem;
+  color: #2A7BE6 !important;
+  font-size: 1rem !important;
+  font-weight: 500;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 90%;
+  max-width: 600px;
+  margin-top: -5rem;
+  margin-left: 33rem;
+  font-family: "Poppins", sans-serif;
+}
+
+.form-row {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.form-input {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border: 1px solid #000;
+  border-radius: 1.5rem;
+  font-size: 1rem;
+  outline: none;
+}
+
+.form-input::placeholder {
+  color: #999;
+}
+
+.phone-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #000;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  flex: 1.1;
+}
+
+.country-code {
+  padding: 0 0.8rem;
+  border-right: 1px solid #000;
+  font-weight: 200;
+  font-size: 0.90rem;
+  color: #000;
+}
+
+.number-input {
+  border: none;
+  flex: 1;
+  padding-left: 0.8rem;
+}
+
+.form-textarea {
+  padding: 1rem;
+  border: 1px solid #000;
+  border-radius: 1.5rem;
+  min-height: 10rem;
+  font-size: 1rem;
+  font-family: 'Kumbh Sans', sans-serif;
+  resize: none;
+}
+
+.send-btn {
+  background-color: #1e73ea;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 2rem;
+  border-radius: 1.5rem;
+  font-size: 1rem;
+  font-weight: 100 !important;
+  cursor: pointer;
+  width: fit-content;
+  transition: background 0.3s;
+}
+
+.send-btn:hover {
+  background-color: #1258c2;
+}
+
+.gm{
+  margin-right: 65rem;
+  margin-top: -18rem;
+}
+
+.gm-text{
+  font-size: 1.3rem;
+  color: #000000;
+  font-weight: 100;
+  position: relative;
+  top: -2.5rem;
+  left: 9rem;
+}
+.gm1{
+  margin-right: 65rem;
+  margin-top: 1rem;
+}
+
+.gm-text1{
+  font-size: 1.3rem;
+  color: #000000;
+  font-weight: 100;
+  position: relative;
+  top: -2.5rem;
+  left: 9rem;
+}
+
+.gm2{
+  margin-right: 65rem;
+  margin-top: 1rem;
+}
+
+.gm-text2{
+  font-size: 1.3rem;
+  color: #000000;
+  font-weight: 100;
+  position: relative;
+  top: -2.5rem;
+  left: 9rem;
+}
+
+
+
+/* ======================================= */
+/* SECTION STYLES */
+/* ======================================= */
+.section {
+    padding: 4rem 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.section p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 5rem;
+    padding: 0 1rem;
+}
+.container2 {
+  display: flex;
+  justify-content: center; /* center them horizontally */
+  align-items: baseline; /* align text baselines */
+  gap: 0.5rem; /* space between the two texts */
+  flex-wrap: wrap; /* responsive: stack if small screen */
+  margin-top: 5rem;
+  padding: 0 1rem;
+}
+.container3 {
+  display: flex;
+  justify-content: center; /* center them horizontally */
+  align-items: baseline; /* align text baselines */
+  gap: 0.5rem; /* space between the two texts */
+  flex-wrap: wrap; /* responsive: stack if small screen */
+  margin-top: 5rem;
+  padding: 0 1rem;
+}
+.container4 {
+  display: flex;
+  justify-content: center; /* center them horizontally */
+  align-items: baseline; /* align text baselines */
+  gap: 0.5rem; /* space between the two texts */
+  flex-wrap: wrap; /* responsive: stack if small screen */
+  margin-top: 5rem;
+  padding: 0 1rem;
+}
+
+.container5 {
+  display: flex;
+  justify-content: center; /* center them horizontally */
+  align-items: baseline; /* align text baselines */
+  gap: 0.5rem; /* space between the two texts */
+  flex-wrap: wrap; /* responsive: stack if small screen */
+  margin-top: 5rem;
+  padding: 0 1rem;
+}
+/* ======================================= */
+/* MOBILE RESPONSIVE */
+/* ======================================= */
+@media (max-width: 768px) {
+    .intro-section {
+        padding: 1.5rem 1rem;
+        min-height: 300px;
+    }
+
+    .text-content {
+        width: 60%;
+        margin-top: 1rem;
+    }
+
+    .img-column {
+        width: 40%; 
+        height: 20rem; 
+        top: 3rem; 
+        right: 1rem;
+    }
+
+    .welcome-heading {
+        font-size: 3rem;
+    }
+
+    .hilingo-logo img {
+        width: 200px;
+        max-width: 200px;
+    }
+
+    .learn, .every {
+        font-size: 1rem;
+    }
+
+   
+
+  
+
+    .dlbut1 {
+        padding: 0.6rem 1.4rem;
+        font-size: 0.9rem;
+    }
+
+    
+
+    /* Optional: slightly larger image on small screens */
+    .img-column3 img {
+        width: 75%;
+        max-width: 320px;
+    }
+
+    .img-column2 img {
+        pointer-events: auto;
+        user-select: auto;
+        -webkit-user-drag: element;
+        touch-action: manipulation;
+        position: absolute;
+        top: 29.5rem;
+        right: 6.6rem;
+    }
+
+    .section {
+        padding: 2rem 1rem;
+    }
+
+    .section h2 {
+        font-size: 2rem;
+    }
+    
+    /* MOBILE: Adjust textt positioning for mobile */
+    .textt {
+        top: 0.5rem;
+        left: 0.5rem;
+        font-size: 1rem;
+    }
+    
+    /* MOBILE: Adjust img-columns 4-7 for mobile */
+    .img-column4 {
+        left: 15rem;
+        top: 8rem;
+        width: 40px;
+        height: 40px;
+    }
+    
+    .img-column4 img {
+        width: 25px;
+        height: 25px;
+    }
+    
+    .img-column5 {
+        left: 15rem;
+        top: 20rem;
+        width: 40px;
+        height: 40px;
+    }
+    
+    .img-column5 img {
+        width: 25px;
+        height: 25px;
+    }
+    
+    .img-column6 {
+        right: 15rem;
+        top: 8rem;
+        width: 40px;
+        height: 40px;
+    }
+    
+    .img-column6 img {
+        width: 25px;
+        height: 25px;
+    }
+    
+    .img-column7 {
+        right: 15rem;
+        top: 20rem;
+        width: 40px;
+        height: 40px;
+    }
+    
+    .img-column7 img {
+        width: 25px;
+        height: 25px;
+    }
+}
+
+/* ======================================= */
+/* TABLET STYLES */
+/* ======================================= */
+@media (min-width: 481px) and (max-width: 768px) {
+    .intro-section {
+        padding: 3rem 2rem;
+    }
+
+    .welcome-heading {
+        font-size: 6vw;
+    }
+
+    .hilingo-logo img {
+        width: 50vw;
+        max-width: 300px;
+    }
+
+    .section {
+        padding: 3rem 2rem;
+    }
+
+}
+
+/* ======================================= */
+/* TRUE MOBILE LAYOUT FIX (Phones only) */
+/* ======================================= */
+@media (max-width: 768px) {
+
+  /* GENERAL RESET FOR MOBILE */
+  html, body {
+    overflow-x: hidden;
+  }
+
+  .intro-section {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 2rem 1rem;
+    min-height: auto;
+    position: relative;
+    top: -8.5rem;
+  }
+
+  .text-content {
+    width: 90%;
+    text-align: center;
+    margin-top: 1rem;
+    position: relative;
+  }
+
+  .welcome-heading {
+    font-size: 1.5rem;
+    margin-top: 5rem;
+    margin-left: -1rem;
+  }
+
+  .hilingo-logo img {
+    width: 180px;
+    height: auto;
+    margin-bottom: 1rem;
+    margin-left: -1rem;
+  }
+
+ .learn {
+    margin: 1cm auto 0 auto; /* centers horizontally */
+    margin-left: -8rem;
+    
+}
+
+
+  .every {
+    font-size: 0.90rem;
+    color: #777;
+    margin: 0 auto 1rem auto;
+    margin-left: -8rem;
+  }
+
+.box {
+    margin: 0; 
+    border-style: solid;
+    border-color: #C6DAF4;
+    background-color: #C6DAF4;
+    height: 0.45rem;
+    pointer-events: auto;
+    user-select: auto;
+    -webkit-user-drag: element;
+    touch-action: manipulation;
+    cursor: pointer;
+}
+
+
+
+  .dlbut1 {
+    font-size: 0.7rem;
+    padding: 0.5rem 1rem;
+    margin-top: -1rem;
+    margin-left: -15rem;
+  }
+
+  /* IMAGE ON MOBILE - CENTERED */
+  .img-column {
+    position: relative;
+    width: 50%;
+    height: auto;
+    left: 5.2rem;
+    top: -8.5rem;
+  }
+
+  .img-column img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+  }
+
+    .img-column2 img {
+        width: 30%;
+        height: 25%;
+        position: relative;
+        top: 18.5rem;
+        left: 5.2rem;
+        
+    }
+
+    #features{
+      margin-top: -22rem;
+    }
+
+    .container {
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 5rem;
+    padding: 0 1rem;
+}
+
+.features1 {
+    color: #007bff !important;
+    font-size: 1.5rem !important;
+    font-weight: 700;
+    display: inline;
+    margin: 0.5rem;
+}
+
+.features2 {
+    color: #000 !important;
+    font-size: 1.5rem !important;
+    font-weight: 700;
+    display: inline;
+    margin: 0;
+}
+
+.img-column3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 10rem; /* move up or down as needed */
+  margin-left: 18rem;
+  z-index: 2;
+}
+  .img-column3 img {
+        width: 140%;
+        max-width: 350px;
+    }
+
+    .img-column4 {
+  position: absolute;
+  left: 0.05rem;
+  top: 2rem;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 15;
+}
+
+.img-column4 img {
+  width: 20px;
+  height: 20px;
+  
+}
+
+.img-column5 {
+  position: absolute;
+  left: 1.60rem;
+  top: 10.3rem;
+  width: 10px;
+  height: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 15;
+}
+
+
+.img-column5 img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.img-column6 {
+  position: absolute;
+  left: 1.60rem;
+  top: 16.6rem;
+  width: 10px;
+  height: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 15;
+}
+.img-column6 img {
+  width: 21px;
+  height: 21px;
+  object-fit: contain;
+}
+.img-column7 {
+  position: absolute;
+  left: 1.60rem;
+  top: 25.2rem;
+  width: 10px;
+  height: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 15;
+}
+.img-column7 img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+  /* BORDERS - STACKED FOR MOBILE */
+  .border4{
+    width: 20rem;
+    border-style: solid;
+    border-color: #2a7ce6ce;
+    border-radius: 1rem;
+    height: 40rem;
+    position: relative;
+    top: -18rem;
+    left: -0.50rem;
+}
+
+ 
+  /* BLUE CIRCLES - CENTERED ABOVE TEXT */
+ .blue-circle {
+    position: absolute;
+    left: 1rem;
+    top: 2.9rem;
+    width: 30px;
+    height: 30px;
+    background-color: #007bff; /* blue */
+     border-radius: 50%; /* makes it a circle */ 
+}
+.blue-circle2 {
+    position: absolute;
+    left: 1rem;
+    top: 9.7rem;
+    width: 30px;
+    height: 30px;
+    background-color: #007bff; /* blue */
+     border-radius: 50%; /* makes it a circle */ 
+}
+.blue-circle3 {
+    position: absolute;
+    left: 1rem;
+    top: 16rem;
+    width: 30px;
+    height: 30px;
+    background-color: #007bff; /* blue */
+     border-radius: 50%; /* makes it a circle */ 
+}
+.blue-circle4 {
+    position: absolute;
+    left: 1rem;
+    top: 24.5rem;
+    width: 30px;
+    height: 30px;
+    background-color: #007bff; /* blue */
+     border-radius: 50%; /* makes it a circle */ 
+}
+
+  /* TEXTS INSIDE BORDERS */
+ .textt {
+    position: absolute;
+    top: 1rem; /* Upper position */
+    left: 4.5rem; /* Left position */
+    color: black !important;
+    font-size: 1rem !important;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+
+ .textt2{
+    position: absolute;
+    top: 2.5rem; /* Upper position */
+    left: 4rem; /* Left position */
+    color: #878282 !important;
+    font-size: 0.65rem !important;
+    width: 13.5rem;
+    text-align: justify;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+ .textt3 {
+    position: absolute;
+    top: 7rem; /* Upper position */
+    left: 4.5rem; /* Left position */
+    color: black !important;
+    font-size: 1rem !important;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+ .textt4{
+    position: absolute;
+    top: 9rem; /* Upper position */
+    left: 4rem; /* Left position */
+    color: #878282 !important;
+    font-size: 0.65rem !important;
+    width: 13.5rem;
+    text-align: justify;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+.textt5 {
+    position: absolute;
+    top: 13.5rem; /* Upper position */
+    left: -0.1rem; /* Left position */
+    color: black !important;
+    font-size: 1rem !important;
+    width: 20rem;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+.textt6{
+    position: absolute;
+    top: 15.3rem; /* Upper position */
+    left: 4rem; /* Left position */
+    color: #878282 !important;
+    font-size: 0.65rem !important;
+    width: 13.5rem;
+    text-align: justify;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+.textt7 {
+    position: absolute;
+    top: 20rem; /* Upper position */
+    left: -1rem; /* Left position */
+    color: black !important;
+    font-size: 1rem !important;
+    width: 20rem;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+.textt8{
+    position: absolute;
+    top: 23.5rem; /* Upper position */
+    left: 4rem; /* Left position */
+    color: #878282 !important;
+    font-size: 0.65rem !important;
+    width: 13.5rem;
+    text-align: justify;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+.textt9 {
+    position: absolute;
+    top: 30rem; /* Upper position */
+    right: 3rem; /* Left position */
+    color: #2A7BE6 !important;
+    font-size: 1.3rem !important;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+.textt10{
+    position: absolute;
+    top: 32.5rem; /* Upper position */
+    left: 2.5rem; /* Left position */
+    color: #878282 !important;
+    font-size: 0.70rem !important;
+    width: 16rem;
+    text-align:center;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+.textt11{
+    position: absolute;
+    top: 37rem; /* Upper position */
+    left: 2.5rem; /* Left position */
+    color: #878282 !important;
+    font-size: 0.60rem !important;
+    width: 16rem;
+    text-align:center;
+    font-weight: 500;
+    margin: 0;
+    z-index: 10;
+}
+  /* ABOUT SECTION STACKED */
+.container2 {
+  display: flex;
+  justify-content: center; /* center them horizontally */
+  align-items: baseline; /* align text baselines */
+  gap: 0.5rem; /* space between the two texts */
+  flex-wrap: wrap; /* responsive: stack if small screen */
+  margin-top: 5rem;
+  padding: 0 1rem;
+}
+
+.about1{
+    color:  black !important;
+    font-size: 1.5rem !important;
+    font-weight: 700;
+    display: inline !important;
+    margin: -0.12rem;
+    width: 14rem;
+    text-align: justify;
+}
+
+.about2 {
+  color: #007bff !important;
+  font-size: clamp(1.6rem, 5vw, 2.5rem) !important;
+  font-weight: 700;
+  position: relative; /* keeps it consistent but movable */
+  display: block;
+  text-align: center;
+  margin: 0 auto;
+  width: 100%;
+
+  /* You can adjust these freely */
+  top: -4rem;   /* move up (-) or down (+) */
+  left: 4.5rem;  /* move left (-) or right (+) */
+}
+
+
+.about3 {
+    color: #878282 !important;
+    font-size: 0.80rem !important;
+    font-weight: 1rem;
+    width: 20rem;
+    display: inline;
+    position: relative;
+    top: -5rem;
+}
+ .about4 {
+    position: absolute;
+    top: 1rem; /* Inside border5 */
+    left: 5.6rem; /* Inside border5 */
+    color: black !important;
+    font-size: 1.2rem !important;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+
+.about5{
+    position: absolute;
+    top: 3.5rem; /* Below about4 */
+    left: .70rem; /* Inside border5 */
+    color: #878282 !important;
+    font-size: 0.80rem !important;
+    width: 21rem;
+    text-align: justify;
+    font-weight: 400;
+    margin: 0;
+    z-index: 10;
+    line-height: 1.4;
+}
+.about6{
+    position: absolute;
+    top: 1rem; /* Inside border6/border7 */
+    left: 6rem; /* Inside border6/border7 */
+    color: black !important;
+    font-size: 1.2rem !important;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+
+.about7{
+    position: absolute;
+    top: 3.5rem; /* Below about6 */
+    left: 2rem; /* Inside border6/border7 */
+    color: #878282 !important;
+    font-size: 0.80rem !important;
+    width: 18rem;
+    text-align: justify;
+    font-weight: 400;
+    margin: 0;
+    z-index: 10;
+    line-height: 1.4;
+}
+.about8{
+    position: absolute;
+    top: 1rem; /* Inside border6/border7 */
+    left: 2.5rem; /* Inside border6/border7 */
+    color: black !important;
+    font-size: 1.2rem !important;
+    font-weight: 600;
+    margin: 0;
+    z-index: 10;
+}
+
+.about9{
+    position: absolute;
+    top: 3.5rem; /* Below about6 */
+    left: 1rem; /* Inside border6/border7 */
+    color: #878282 !important;
+    font-size: 0.80rem !important;
+    width: 20rem;
+    text-align: justify;
+    font-weight: 400;
+    margin: 0;
+    z-index: 10;
+    line-height: 1.4;
+}
+.about10{
+    color: #000 !important;
+    font-size: 1.3rem !important;
+    font-weight: 600 !important;
+    position: relative;
+    top: 11rem;
+    margin-top: -5rem;
+}
+.border5{
+    width: 22rem;
+    border-style: solid;
+    border-color: #2a7ce6ce;
+    border-radius: 1rem;
+    height: 22rem;
+    position: relative;
+    top: -3rem;
+    left: 0.10rem;
+}
+.border6{
+    width: 22rem;
+    border-style: solid;
+    border-color: #2a7ce6ce;
+    border-radius: 1rem;
+    height: 13.5rem;
+    position: relative;
+    top: -1rem;
+    left: 0.10rem;
+}
+.border7{
+    width: 22rem;
+    border-style: solid;
+    border-color: #2a7ce6ce;
+    border-radius: 1rem;
+    height: 22.5rem;
+    position: relative;
+    top: 1rem;
+    left: 0.10rem;
+}
+
+
+  /* ABOUT ROW - MAKE VERTICAL ON PHONES */
+ .about-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6rem; /* use smaller, consistent gap */
+  margin-top: 1rem;
+  position: relative;
+  width: 100%;
+}
+
+  .about-item {
+    width: 100%;
+    text-align: center;
+  }
+
+  .about-icon {
+    position: absolute;
+    top: 11rem;
+    left: 5.5rem;
+    width: 30px;
+    height: 30px;
+  }
+
+  .about-item p {
+    font-size: 0.85rem;
+    position: absolute;
+    width: 70rem;
+    top: 11rem;
+    left: -21rem;
+  }
+  .about-item p {
+  -webkit-text-size-adjust: none;
+  font-size: 0.95rem;
+}
+
+
+   /* ================= TEAM SECTION ================= */
+  
+.container3 {
+  display: flex;
+  justify-content: center; /* center them horizontally */
+  align-items: baseline; /* align text baselines */
+  gap: 0.5rem; /* space between the two texts */
+  flex-wrap: wrap; /* responsive: stack if small screen */
+  margin-top: 5rem;
+  padding: 0 1rem;
+}
+
+.featuress1 {
+    color: #007bff !important;
+    font-size: 1.5rem !important;
+    font-weight: 700;
+    display: inline;
+    margin: 0.5rem;
+}
+
+.featuress2 {
+    color: #000 !important;
+    font-size: 1.5rem !important;
+    font-weight: 700;
+    display: inline;
+    margin: 0;
+}
+.aboutus1 {
+  position: absolute; /* allows free movement */
+  top: -2rem;          /* move up/down */
+  left: 1rem;         /* move left/right */
+  color: #878282 !important;
+  font-size: 0.80rem !important;
+  font-weight: 400;
+  width: 25rem;
+  max-width: 90%;
+  z-index: 10;
+}
+
+/* --- Responsive adjustment for phones (keeps same look) --- */
+@media (max-width: 768px) {
+  .aboutus1 {
+    position: relative; /* let it flow on smaller screens */
+    top: -2rem;
+    left: 0;
+    margin: 2rem auto;
+    width: 90%;
+    text-align: center;
+  }
+}
+
+
+
+.team2 {
+  width: 35rem;
+  height: auto;
+  margin-top: -10.2rem;
+  margin-left: -6rem ;
+}
+
+
+.team2 img {
+  width: 50%;       /* fills container width */
+  height: auto;      /* keeps proper ratio */
+  object-fit: cover; /* crops if needed */
+}
+
+.picpic{
+    width: 20rem;
+    border-style: solid;
+    border-color: #2a7ce6ce;
+    border-radius: 1rem;
+    height: 15rem;
+    position: relative;
+    top:  3rem;
+    left: 1.5rem;
+}
+/* --- TEAM GRID LAYOUT (Scrollable) --- */
+.team-grid {
+  display: flex;
+  flex-wrap: nowrap;           /* keeps all items in one row */
+  overflow-x: auto;            /* enables horizontal scroll */
+  overflow-y: hidden;
+  justify-content: flex-start; /* align left for scroll flow */
+  align-items: flex-start;
+  gap: 3rem;
+  margin-top: 2rem;
+  padding: 2rem;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;       /* Firefox */
+}
+
+/* Optional: Style the scrollbar (Webkit browsers like Chrome, Edge) */
+.team-grid::-webkit-scrollbar {
+  height: 8px;
+}
+.team-grid::-webkit-scrollbar-track {
+  background: #f0f0f0;
+  border-radius: 10px;
+}
+.team-grid::-webkit-scrollbar-thumb {
+  background: #2A7BE6;
+  border-radius: 10px;
+}
+.team-grid::-webkit-scrollbar-thumb:hover {
+  background: #1d5bb8;
+}
+
+/* --- TEAM MEMBER --- */
+.team-member {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 187.52px;
+  flex-shrink: 0; /* prevent from resizing in scroll view */
+}
+
+/* --- TEAM BOX --- */
+.team-box {
+  width: 80%;
+  height: 150px;
+  border: 3px solid #2A7BE6;
+  border-radius: 1rem;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.team-box:hover {
+  transform: scale(1.05);
+}
+
+.team-box img {
+  width: 110%;
+  height: 105%;
+  object-fit: contain;
+}
+
+/* --- TEAM TEXT INFO --- */
+.team-name {
+  color: #2A7BE6 !important;
+  font-weight: 600;
+  font-size: 1.1rem !important;
+  width: 20rem;
+  margin-top: 0.6rem;
+  margin-bottom: 0.2rem;
+}
+
+.team-role {
+  font-size: 1.1rem !important;
+  color: black !important;
+  width: 20rem;
+  margin-top: -0.8rem;
+}
+
+/* --- TEAM DESCRIPTION --- */
+.team-desc {
+  font-size: 0.8rem !important;
+  color: #878282;
+  width: 13.5rem;
+  text-align: justify;
+  margin-top: 0.3rem;
+}
+
+ /* ================= CONTACT / DOWNLOAD STEPS ================= */
+.container4 {
+  display: flex;
+  justify-content: center; /* center them horizontally */
+  align-items: baseline; /* align text baselines */
+  gap: 0.5rem; /* space between the two texts */
+  flex-wrap: wrap; /* responsive: stack if small screen */
+  margin-top: 5rem;
+  padding: 0 1rem;
+}
+
+.con1,
+.con2,
+.con3,
+.con4,
+.con5 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem) !important;
+  font-weight: 600;
+  display: inline;
+  margin: 0 0.1rem; /* only side margin */
+  line-height: 1.1; /* reduce vertical spacing between lines */
+}
+
+
+.circle-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-left: 3rem;
+  margin-top: 4rem;
+}
+
+.circle-row {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  position: relative;
+}
+
+.ring {
+  position: absolute;
+  width: 25px;
+  height: 25px;
+  left: -14px;
+  top: -10px;
+  z-index: 0; /* behind the circle */
+}
+
+.number-circle {
+   position: absolute;
+  top: -0.50rem;    /* adjust this */
+  left: -0.70rem;   /* adjust this */
+  width: 20px;
+  height: 20px;
+  min-width: 20px;   /* prevent flexbox from shrinking */
+  min-height: 20px;  /* prevents distortion on mobile */
+  border-radius: 50%;
+  background-color: #1e73ea;
+  color: #fff;
+  display: inline-flex; /* inline-flex helps prevent stretching */
+  justify-content: center;
+  align-items: center;
+  font-size: 15px;
+  font-weight: bold;
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0; /* stops flexbox from resizing it */
+  box-sizing: border-box;
+}
+.step-text {
+  font-size: 0.70rem;
+  color: #000000;
+  font-weight: 200;
+  margin-left: -2rem;
+  margin-top: -1rem;
+  text-align: justify;
+}
+.qr-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-top: 2rem; /* natural spacing, no hard-coded offsets */
+  margin-left: 0;
+  width: 100%;
+  position: relative;
+}
+
+/* QR code box */
+.qr-code {
+  width: clamp(8rem, 30vw, 16rem);
+  height: clamp(8.5rem, 31vw, 16.5rem);
+  border: 1px solid #2A7BE6;
+  border-radius: 1rem;
+  padding: 1rem;
+  transition: transform 0.2s ease;
+  margin-left: -2rem;
+}
+
+.qr-code:hover {
+  transform: scale(1.05);
+}
+
+/* QR label text */
+.qr-text {
+  margin-top: 0.5rem;
+  margin-left: -2rem;
+  color: #2A7BE6 !important;
+  font-size: clamp(0.8rem, 2.5vw, 1rem) !important;
+  font-weight: 500;
+}
+
+/* ✅ Mobile layout adjustment */
+@media (max-width: 768px) {
+  .qr-section {
+    margin-top: 1rem; /* pushes it below the steps naturally */
+    order: 10; /* ensures it appears AFTER other flex items if inside a parent flex */
+  }
+
+  .qr-code {
+    width: clamp(6rem, 40vw, 10rem);
+    height: clamp(6.5rem, 42vw, 10.5rem);
+    padding: 0.5rem;
+  }
+
+  .qr-text {
+    font-size: clamp(0.75rem, 3vw, 0.9rem);
+  }
+}
+
+
+/* ================= CONTACT FORM ================= */
+
+.container5 {
+  display: flex;
+  justify-content: center; /* center them horizontally */
+  align-items: baseline; /* align text baselines */
+  gap: 0.5rem; /* space between the two texts */
+  flex-wrap: wrap; /* responsive: stack if small screen */
+  margin-top: 5rem;
+  padding: 0 1rem;
+}
+.us1 {
+    color: #000 !important;
+    font-size: 1.9rem !important;
+    font-weight: 600;
+    display: inline;
+    margin: 0;
+}
+.us2 {
+    color: #007bff !important;
+    font-size: 1.9rem !important;
+    font-weight: 600;
+    display: inline !important;
+    margin: 0.1rem;
+}
+.us3 {
+  color: #878282 !important;
+  margin-top: -1rem;
+  font-size: clamp(0.7rem, 2vw, 0.8rem) !important;
+  width: clamp(22rem, 85vw, 24.5rem);
+  text-align: center;
+  line-height: 1.3;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  box-sizing: border-box;
+  margin-inline: auto; /* ✅ centers horizontally */
+}
+.us4{
+  color: #000000 !important;
+ margin-top: 3rem;
+ margin-left: 1rem;
+ font-size: 0.80rem !important;
+ font-weight: 300;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: clamp(16rem, 85vw, 32rem);
+  margin: 1.5rem auto 0;
+  gap: 1rem;
+  box-sizing: border-box;
+}
+
+.form-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+/* Inputs + Textarea */
+.form-input,
+.form-textarea {
+  width: 100%;
+  max-width: 10rem;
+  padding: clamp(0.4rem, 1.8vw, 0.6rem);
+  font-size: clamp(0.7rem, 2vw, 0.85rem);
+  border: 1px solid #ccc;
+  border-radius: 0.4rem;
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  border-color: #2A7BE6;
+}
+
+/* Phone input */
+.phone-input {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ccc;
+  border-radius: 0.4rem;
+  padding: 0 0.4rem;
+  box-sizing: border-box;
+}
+
+.country-code {
+  color: #666;
+  margin-right: 0.3rem;
+  font-size: clamp(0.7rem, 2vw, 0.85rem);
+}
+
+.number-input {
+  border: none;
+  flex: 1;
+  font-size: clamp(0.7rem, 2vw, 0.85rem);
+}
+
+/* Textarea smaller */
+.form-textarea {
+  height: clamp(5rem, 20vw, 6.5rem);
+  resize: none;
+}
+
+/* Button */
+.send-btn {
+  background-color: #2A7BE6;
+  color: #fff;
+  font-size: clamp(0.75rem, 2vw, 0.9rem);
+  font-weight: 600;
+  padding: clamp(0.45rem, 1.5vw, 0.6rem) clamp(1rem, 3vw, 1.5rem);
+  border: none;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.send-btn:hover {
+  background-color: #1e5fcf;
+}
+
+/* ✅ Mobile optimization */
+@media (max-width: 768px) {
+  .contact-form {
+    width: 90%;
+    margin-top: 1rem;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .form-input,
+  .form-textarea {
+    max-width: 100%;
+  }
+
+  .send-btn {
+    width: 100%;
+  }
+}
+/* Force all three items (gm, gm1, gm2) to stay aligned in one row */
+.gm-container {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: clamp(1rem, 3vw, 1.5rem) !important;
+  margin-top: 4rem !important;
+  flex-wrap: nowrap !important;  /* ✅ prevents "location" from wrapping below */
+  flex-direction: row !important;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Each icon-text pair */
+.gm, .gm1, .gm2 {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;     /* vertical center fix */
+  justify-content: center !important;
+  gap: 0.35rem !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  white-space: nowrap !important;
+  line-height: 1.1 !important;        /* normalize baseline height */
+  vertical-align: middle !important;
+  transform: translateY(0.05rem);     /* ✅ small nudge for Android baseline */
+}
+
+/* Icons */
+.gm img, .gm1 img, .gm2 img {
+  display: inline-block !important;
+  width: clamp(20px, 3.5vw, 24px) !important;
+  height: clamp(20px, 3.5vw, 24px) !important;
+  object-fit: contain !important;
+  vertical-align: middle !important;
+  position: relative;
+  top: 0.03rem;                      /* ✅ visually centers on Android */
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+/* Text */
+.gm-text, .gm-text1, .gm-text2 {
+  display: inline-flex !important;
+  align-items: center !important;
+  font-size: clamp(0.75rem, 2vw, 0.9rem) !important;
+  color: #000 !important;
+  font-weight: 400 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  line-height: 1.2 !important;
+  position: relative;
+  top: 0.1rem;                      /* ✅ perfectly aligns baseline across OS */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+               Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans",
+               "Helvetica Neue", sans-serif !important;
+}
+
+/* Prevent layout issues caused by parent styles */
+.gm, .gm1, .gm2, .gm-text, .gm-text1, .gm-text2 {
+  width: auto !important;
+  min-width: 0 !important;
+  position: static !important;
+  float: none !important;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Small screen tweak */
+@media (max-width: 420px) {
+  .gm, .gm1, .gm2 {
+    gap: 0.25rem !important;
+    font-size: 0.75rem !important;
+  }
+  .gm-text, .gm-text1, .gm-text2 {
+    white-space: normal !important;
+    text-align: center;
+  }
+}
+
+
+
+
+  /* SPACING FIXES */
+  #feature {
+    margin-top: 5rem;
+  }
+
+  #about-hilingo {
+    margin-top: -22rem;
+  }
+   #about-us{
+    margin-top:9rem;
+   }
+   #contact{
+    margin-top: -5rem;
+   }
+   #download{
+    margin-top: -5rem;
+   }
+}
+
