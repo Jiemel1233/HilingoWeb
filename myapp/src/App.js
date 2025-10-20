@@ -338,6 +338,8 @@ function App() {
               <img src="./assets/qrcode.png" alt="QR Code" className="qr-code" />
             </a>
             <p className="qr-text">Scan or Download the QR Code</p>
+            <a href="https://www.dropbox.com/scl/fi/2kjm7q7p551th0z2c53cd/HILINGO-USER-MANUAL.pdf?rlkey=sca4qt7ewk48y0c9cx6cvj297&st=7e7bvy5a&dl=0" className="dlbut2">
+            Download User Manual</a>
           </div>
         </div>
       </section>

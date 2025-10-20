@@ -1008,6 +1008,26 @@ margin-top: 20rem;
   font-size: 1rem !important;
   font-weight: 500;
 }
+.dlbut2 {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.8rem;
+    border-radius: 10rem; 
+    font-weight: 450;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-block;
+    position: static;
+    margin-top: 1rem;
+    margin-left: 1rem;
+}
+
+.dlbut2:hover {
+    background-color: #0056b3;
+}
 
 .contact-form {
   display: flex;
@@ -1460,20 +1480,34 @@ margin-top: 20rem;
 }
 
 .features1 {
-    color: #007bff !important;
-    font-size: 1.5rem !important;
-    font-weight: 700;
-    display: inline;
-    margin: 0.5rem;
+  color: #007bff !important;
+  font-size: 1.3rem !important;
+  font-weight: 700;
+  display: inline;
+  margin: 0.5rem;
 }
 
 .features2 {
-    color: #000 !important;
-    font-size: 1.5rem !important;
-    font-weight: 700;
-    display: inline;
-    margin: 0;
+  color: #000 !important;
+  font-size: 1.3rem !important;
+  font-weight: 700;
+  display: inline;
+  margin: 0;
 }
+/* Mobile optimization */
+@media (max-width: 600px) {
+  .features1,
+  .features2 {
+    font-size: 1.3rem !important;
+    display: inline; /* allows wrapping with spacing */
+    text-align: center;
+    margin: 0.2rem 0.4rem; /* adjusted gap */
+    position: relative;
+    top: 0.60rem; /* moves text slightly upward */
+  }
+}
+
+
 
 .img-column3 {
   display: flex;
@@ -2230,6 +2264,26 @@ margin-top: 20rem;
   }
 }
 
+.dlbut2 {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.8rem;
+    border-radius: 10rem; 
+    font-weight: 450;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+    text-decoration: none;
+    display: inline-block;
+    position: static;
+    margin-top: 1rem;
+    margin-right: 3rem;
+}
+
+.dlbut2:hover {
+    background-color: #0056b3;
+}
 
 /* ================= CONTACT FORM ================= */
 
