@@ -65,7 +65,7 @@ function App() {
             </p>
           </div>
 
-          <a href="https://tinyurl.com/5cxbsnfj" className="dlbut1">
+          <a href="https://www.dropbox.com/scl/fi/d61we1c3xprql6da8p4dx/app-release.apk?rlkey=qoimixnkt9zkjtd4742vzdvcy&st=twnc76e4&dl=1" className="dlbut1">
             DOWNLOAD NOW
           </a>
         </div>
