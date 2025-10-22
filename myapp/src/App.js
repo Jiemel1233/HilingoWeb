@@ -178,7 +178,7 @@ function App() {
           </p>
 
           <p className="textt9">NO MORE POINTING!</p>
-          <p className="textt10">Order food, find directions, and chat easily. Our reliable (85−90% accurate) speech-to-text feature understands what you mean.
+          <p className="textt10">Order food, find directions, and chat easily. Our reliable speech-to-text feature understands what you mean.
 </p>
           <p className="textt11">(Note: Speech-to-text features require an active internet connection.)</p>
         </div>
