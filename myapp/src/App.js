@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Navbar from "./components/Navbar.jsx";
 import "./styles.css";
 import { collection, addDoc } from "firebase/firestore";
@@ -12,6 +12,52 @@ function App() {
     email: "",
     message: "",
   });
+  useEffect(() => {
+    const handleContextMenu = (e) => {
+      e.preventDefault();
+      alert("Right-click is disabled on this site.");
+    };
+
+    const handleKeyDown = (e) => {
+
+      if (e.key === "F12") {
+        e.preventDefault();
+        alert("Inspect Element is disabled.");
+      }
+      
+      if (e.ctrlKey && e.shiftKey && e.key.toLowerCase() === "i") {
+        e.preventDefault();
+        alert("Developer Tools are disabled.");
+      }
+      
+      if (e.ctrlKey && e.key.toLowerCase() === "u") {
+        e.preventDefault();
+        alert("Viewing page source is disabled.");
+      }
+      
+      if (e.ctrlKey && e.key.toLowerCase() === "c") {
+        e.preventDefault();
+        alert("Copying content is disabled.");
+      }
+      
+      if (e.ctrlKey && e.key.toLowerCase() === "v") {
+        e.preventDefault();
+        alert("Pasting is disabled.");
+      }
+    };
+
+    document.addEventListener("contextmenu", handleContextMenu);
+    document.addEventListener("keydown", handleKeyDown);
+
+    
+    return () => {
+      document.removeEventListener("contextmenu", handleContextMenu);
+      document.removeEventListener("keydown", handleKeyDown);
+    };
+  }, []);
+
+
+
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
@@ -39,9 +85,9 @@ function App() {
     <div className="app-container">
       <Navbar />
 
-      {/* ================= HOME / INTRO SECTION ================= */}
+      
       <div className="intro-section" id="home">
-        {/* 1. Text and Boxes Column */}
+        
         <div className="text-content">
           <div className="img-column2">
             <img src="/assets/owl 1.png" alt="Mobile Phones Displaying App" />
@@ -75,7 +121,7 @@ function App() {
         </div>
       </div>
 
-      {/* ================= FEATURES SECTION ================= */}
+      
       <section id="features" className="section">
         <div className="container">
           <p className="features1">Features</p>
@@ -138,11 +184,11 @@ function App() {
         </div>
       </section>
 
-      {/* ================= ABOUT HILINGO SECTION ================= */}
+      
       <section id="about-hilingo" className="section">
         <div className="container2">
           <p className="about1">Behind the Screens: Our Finding</p>
-          <p className="about2">Visions</p>
+          <p className="about2">Vision</p>
           <p className="about3">
             Discover the ideas and passion that inspired our team to create Hilingo, making Hiligaynon learning accessible and fun for everyone.
           </p>
@@ -220,7 +266,7 @@ function App() {
         </div>
       </section>
 
-      {/* ================= TEAM SECTION ================= */}
+      
       <section id="about-us" className="section">
         <div className="container3">
           <p className="featuress1">MEET OUR</p>
@@ -304,7 +350,7 @@ function App() {
   </div>
       </section>
 
-      {/* ================= CONTACT / DOWNLOAD STEPS ================= */}
+      
       <section id="contact" className="section">
         <div className="container4">
           <p className="con1">Steps to</p>
@@ -344,7 +390,7 @@ function App() {
         </div>
       </section>
 
-      {/* ================= CONTACT FORM ================= */}
+      
       <section id="download" className="section">
         <div className="container5">
           <p className="us1">Contact</p>
